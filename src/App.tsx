@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Calendar, Download, RefreshCw, AlertCircle, CheckCircle2, History, TrendingUp, BarChart3, LayoutDashboard, Layers, FileSpreadsheet } from 'lucide-react';
 import { format } from 'date-fns';
 import ExcelJS from 'exceljs';
+import { Analytics } from '@vercel/analytics/react';
 import { DayComparison, FetchLog } from './types';
 
 export default function App() {
@@ -777,6 +778,7 @@ export default function App() {
            )}
          </AnimatePresence>
       </main>
+      <Analytics />
     </div>
   );
 }
