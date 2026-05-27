@@ -1,0 +1,6 @@
+{
+  "name": "Analiza obrotów GPW & Bondspot",
+  "description": "Narzędzie do porównywania obrotów obligacjami skarbowymi między GPW a BondSpot w zadanych zakresach dat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
